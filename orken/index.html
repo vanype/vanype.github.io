@@ -109,6 +109,8 @@
   .gallery figcaption{background:#12121a}
   .role-card p.private{font-size:12.5px;color:var(--dim)}
   .demo-note{margin:16px 0 0;font-size:13.5px;color:var(--dim)}
+  .client-note{margin:-6px 0 20px;display:inline-block;font-size:14.5px;color:#d9f5ef;border:1px solid rgba(92,200,181,.35);background:rgba(92,200,181,.08);border-radius:999px;padding:7px 16px}
+  .client-note b{color:#fff}
   @media(max-width:640px){.gallery{gap:10px}.gallery figcaption{font-size:12.5px;padding:8px 10px}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
@@ -148,6 +150,7 @@ window.NOVA_MEDIA = {
   <div class="wrap"><div class="hero-split">
    <div class="hero-inner">
     <p class="eyebrow reveal" style="--d:.1s"><span class="dot" aria-hidden="true"></span>2026 · работает на novakpi.kz · раньше — NOVA KPI</p>
+    <p class="client-note reveal" style="--d:.3s">В ежедневной работе Örken использует сеть кофеен <b>The Beze</b></p>
     <h1 class="blur-text"><span class="gradient-text">Örken</span></h1>
     <p class="role reveal" style="--d:.5s"><span class="shiny">Операционный хаб сети</span></p>
     <p class="tagline reveal" style="--d:.58s">Показывает состояние сети, а не следит за людьми.</p>
@@ -161,7 +164,7 @@ window.NOVA_MEDIA = {
    <div class="phone-slot reveal" id="video-slot" style="--d:.4s" hidden></div>
   </div>
   <div class="stats">
-      <div class="stat reveal" style="--d:.9s"><b data-count="244">244</b><span>моих коммита за май–декабрь 2026</span></div>
+      <div class="stat reveal" style="--d:.9s"><b data-count="332">332</b><span>коммита за май–декабрь 2026</span></div>
       <div class="stat reveal" style="--d:.98s"><b data-count="126">126</b><span>миграций базы данных</span></div>
       <div class="stat reveal" style="--d:1.06s"><b data-count="34">34</b><span>файла роутов API на сервере</span></div>
       <div class="stat reveal" style="--d:1.14s"><b data-count="135">135</b><span>файлов автотестов</span></div>
@@ -175,7 +178,7 @@ window.NOVA_MEDIA = {
 <section id="overview">
   <div class="sec-head reveal"><span class="sec-num" aria-hidden="true">01</span><h2>О проекте</h2></div>
   <p class="intro reveal">В кофейне много мелкой, но важной рутины: кто сегодня на смене, что нужно сделать до открытия, что осталось на складе, что списали и почему. Обычно это живёт в чатах, таблицах и на бумаге. Örken собирает всё это в одну систему, где у каждого своя роль и свой экран.</p>
-  <p class="intro muted reveal">Я автор и основной разработчик платформы: архитектура, бэкенд, фронтенд и деплой. Сейчас Örken работает на <a class="link" href="https://novakpi.kz" target="_blank" rel="noopener">novakpi.kz</a>.</p>
+  <p class="intro muted reveal">Я автор и единственный разработчик платформы: архитектура, бэкенд, фронтенд и деплой. Сейчас Örken работает на <a class="link" href="https://novakpi.kz" target="_blank" rel="noopener">novakpi.kz</a>, и в ежедневной работе её использует сеть кофеен The Beze.</p>
 
   <h2 class="sub reveal">Для кого</h2>
   <div class="who">
@@ -315,22 +318,23 @@ window.NOVA_MEDIA = {
     </div>
     <div class="card spotlight reveal" style="--d:.08s;--glow:62,230,196">
       <h3>Коммиты по месяцам</h3>
-      <p class="meta">2026 · моих коммитов: 244</p>
-      <div class="chart reveal" role="img" aria-label="Мои коммиты по месяцам 2026 года: май 21, июнь 17, июль 83, август 62, сентябрь 6, октябрь 37, ноябрь 13, декабрь 5">
-        <div class="bar"><em>21</em><i style="height:25%"></i><small>май</small></div>
-        <div class="bar"><em>17</em><i style="height:20%"></i><small>июн</small></div>
-        <div class="bar"><em>83</em><i style="height:100%;transition-delay:.1s"></i><small>июл</small></div>
-        <div class="bar"><em>62</em><i style="height:75%;transition-delay:.15s"></i><small>авг</small></div>
-        <div class="bar"><em>6</em><i style="height:7%;transition-delay:.2s"></i><small>сен</small></div>
-        <div class="bar"><em>37</em><i style="height:45%;transition-delay:.25s"></i><small>окт</small></div>
-        <div class="bar"><em>13</em><i style="height:16%;transition-delay:.3s"></i><small>ноя</small></div>
-        <div class="bar"><em>5</em><i style="height:6%;transition-delay:.35s"></i><small>дек</small></div>
+      <p class="meta">2026 · всего коммитов: 332</p>
+      <div class="chart reveal" role="img" aria-label="Коммиты по месяцам 2026 года: май 21, июнь 17, июль 83, август 62, сентябрь 6, октябрь 39, ноябрь 99, декабрь 5">
+        <div class="bar"><em>21</em><i style="height:21%"></i><small>май</small></div>
+        <div class="bar"><em>17</em><i style="height:17%"></i><small>июн</small></div>
+        <div class="bar"><em>83</em><i style="height:84%;transition-delay:.1s"></i><small>июл</small></div>
+        <div class="bar"><em>62</em><i style="height:63%;transition-delay:.15s"></i><small>авг</small></div>
+        <div class="bar"><em>6</em><i style="height:6%;transition-delay:.2s"></i><small>сен</small></div>
+        <div class="bar"><em>39</em><i style="height:39%;transition-delay:.25s"></i><small>окт</small></div>
+        <div class="bar"><em>99</em><i style="height:100%;transition-delay:.3s"></i><small>ноя</small></div>
+        <div class="bar"><em>5</em><i style="height:5%;transition-delay:.35s"></i><small>дек</small></div>
       </div>
   </div>
 
   <h2 class="sub reveal">Моя роль</h2>
   <div class="card spotlight role-card reveal" style="--glow:255,122,217">
-    <p>Автор и основной разработчик: архитектура, бэкенд, фронтенд, деплой. 244 коммита в репозитории — мои.</p>
+    <p>Автор и единственный разработчик: архитектура, бэкенд, фронтенд, деплой. Все 332 коммита в репозитории — мои.</p>
+    <p>Часть работы — деплой, релизы, рутинные изменения — делают мои собственные AI-агенты, которых я настроил и которыми управляю.</p>
     <p class="private">Код закрыт.</p>
   </div>
 </section>
